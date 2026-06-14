@@ -1,0 +1,5 @@
+RSI below 30 indicates oversold condition.
+RSI above 70 indicates overbought condition.
+Positive sentiment suggests bullish trend.
+High volatility indicates high risk.
+Diversification reduces risk.

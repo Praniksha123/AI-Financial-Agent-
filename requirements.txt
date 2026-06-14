@@ -1,0 +1,12 @@
+streamlit
+matplotlib
+python-dotenv
+langchain-openai
+langchain-community
+faiss-cpu
+sentence-transformers
+yfinance
+newsapi-python
+pandas
+ta
+plotly
